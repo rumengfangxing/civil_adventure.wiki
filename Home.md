@@ -35,6 +35,12 @@ Comprehensive guide for modpack authors, server admins, datapack creators, and K
 
 ---
 
+## 📜 许可证协议 (License Terms)
+* **模组核心代码与二进制 (Mod Core, Source & Binaries)**：采用 **All Rights Reserved (ARR / 保留所有权利)**。核心归一化算法与区域架构涉及对文礼 (Civillis) 底层逻辑的适配重构，受原作者与知识产权保护，严禁未经授权的逆向、修改或二次分发。
+* **数据包配置与资产 (Datapack Assets & Configurations)**：采用 **[MIT License](https://opensource.org/licenses/MIT)** 开源。整合包作者可自由引用、修改、定制与再分发所有派系规格 (`adventure_factions`)、实体配置 (`adventure_entities`)、压制燃料 (`adventure_suppressor_fuel`) 及 KubeJS 联动脚本。
+
+---
+
 ## 🔗 相关链接 / Links
 * 📦 **[GitHub 源码仓库 (Source Repository)](https://github.com/rumengfangxing/civil_adventure)**
 * 🚀 **[版本发布日志 (Releases & Changelogs)](https://github.com/rumengfangxing/civil_adventure/releases)**
